@@ -1,5 +1,7 @@
 # Nox Motion · 夜喵动效
 
+[MIT · 代码 / Code](LICENSE) · [品牌与素材 / Brand & media](BRAND-RIGHTS.md)
+
 [中文说明](./README.md) · [Local editor](http://127.0.0.1:3211/) · [Landscape frames](./docs/notes-en.jpg) · [Portrait frames](./docs/notes-en-vertical.jpg)
 
 ![Nox, a black cat in lavender headphones, next to the words Motion in rhythm](./docs/nox-en.jpg)
@@ -64,3 +66,6 @@ The [native Studio](http://localhost:3210/Film) keeps Remotion’s own controls.
 Click the black cat or **Nox Motion** in the upper-left corner of the editor to open **About Nox Motion** and read this notice.
 
 © 2026–2027 NOX. This original work is part of the NOX personal brand series. You may not repackage it under the NOX name or distribute it commercially without permission.
+
+
+The notice above applies to branding and media, not the MIT-licensed code. See [scope](BRAND-RIGHTS.md).

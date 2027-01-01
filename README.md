@@ -1,5 +1,9 @@
 # 夜喵动效 · Nox Motion
 
+[MIT · 代码 / Code](LICENSE) · [品牌与素材 / Brand & media](BRAND-RIGHTS.md)
+
+本仓库提供源码。首次使用请按下方源码步骤启动，安装包和本地数据不在仓库中。
+
 [English guide](./README.en.md)　·　[打开本地工作台](http://127.0.0.1:3211/)　·　[查看中文样片分镜](./docs/notes-zh.jpg)　·　[竖屏版](./docs/notes-zh-vertical.jpg)
 
 用一份 [script.json](./script.json) 编排中英文信息短片。Remotion 4 + React 19 + TypeScript + Tailwind CSS 4，固定 **60 fps**。横屏为 **1920 × 1080**，竖屏为 **1080 × 1920**。切换画幅时，主视觉、对比卡、图表和时间轴会分别重新排版。
@@ -232,3 +236,6 @@ npm run build
 点击工作台左上角的黑猫标志或「夜喵动效」，即可在「关于夜喵动效」中查看本声明。
 
 © 2026–2027 NOX 原创出品，归属 NOX 个人品牌系列作品，未经授权禁止冒用名义二次打包或商业分发。
+
+
+以上品牌声明仅适用于品牌和相关素材；原创代码可依 [MIT](LICENSE) 用于商业项目。详见[授权范围](BRAND-RIGHTS.md)。

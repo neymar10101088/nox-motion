@@ -1,0 +1,21 @@
+@import 'tailwindcss' source('./');
+
+@theme {
+  --font-sans: 'Inter Tight Variable', 'Noto Sans SC Variable', sans-serif;
+  --font-serif: 'Noto Serif SC Variable', serif;
+}
+
+.film {
+  font-kerning: normal;
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: antialiased;
+  isolation: isolate;
+  font-synthesis: none;
+  line-height: 1.2;
+}
+.film svg {
+  overflow: visible;
+}
+.film .tabular {
+  font-variant-numeric: tabular-nums;
+}

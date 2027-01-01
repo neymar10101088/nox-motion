@@ -1,0 +1,887 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>夜喵动效 · 样片集</title>
+    <link rel="icon" href="public/brand/nox.png" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      :root {
+        background: #101015;
+        color: #f6f5fd;
+        font:
+          15px/1.5 'Inter',
+          'Segoe UI',
+          'PingFang SC',
+          'Microsoft YaHei',
+          sans-serif;
+        --violet: #c8a6ff;
+        --mint: #7ef1d0;
+        --dim: #aaa7b9;
+        --line: #30303a;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: radial-gradient(80% 80% at 25% 15%, #281e4044, transparent 89%);
+      }
+      a,
+      button {
+        border: none;
+        cursor: pointer;
+        color: inherit;
+        font: inherit;
+        text-decoration: none;
+        background: none;
+      }
+      button {
+        padding: 0;
+      }
+      a,
+      button,
+      .group {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+      }
+      button:focus-visible,
+      a:focus-visible,
+      input:focus-visible {
+        outline: 2px solid var(--mint);
+        outline-offset: 4px;
+      }
+      svg {
+        width: 19px;
+        height: 19px;
+        stroke: currentColor;
+        stroke-width: 1.8;
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        flex: none;
+      }
+      header {
+        background: #18181ff0;
+        border-bottom: 1px solid #ffffff10;
+      }
+      nav,
+      main,
+      .brand-footer {
+        width: min(1520px, 93%);
+        margin: auto;
+      }
+      nav,
+      .headline,
+      section footer,
+      .transport {
+        display: flex;
+        align-items: center;
+      }
+      nav {
+        height: 76px;
+        gap: 13px;
+      }
+      nav strong {
+        font-size: 21px;
+        letter-spacing: -0.03em;
+      }
+      nav img {
+        width: 45px;
+        height: 45px;
+        border-radius: 14px;
+        object-fit: cover;
+      }
+      .tag {
+        font-size: 14px;
+        border-left: 1px solid #383742;
+        color: var(--dim);
+        padding-left: 16px;
+        margin-left: 4px;
+      }
+      .locale {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        margin-left: auto;
+        color: #777586;
+        font-size: 14px;
+      }
+      .locale svg {
+        color: #b3afc5;
+        width: 17px;
+      }
+      .locale button {
+        min-height: 38px;
+        font-weight: 600;
+      }
+      .locale [aria-pressed='true'],
+      button:hover {
+        color: var(--violet);
+      }
+      main {
+        padding: clamp(24px, 4.6vh, 60px) 0 42px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) clamp(305px, 26vw, 393px);
+        gap: clamp(22px, 2.5vw, 40px);
+      }
+      .headline {
+        justify-content: space-between;
+        margin: 0 0 22px;
+        gap: 12px;
+      }
+      h1,
+      h2,
+      p {
+        margin: 0;
+      }
+      h1 {
+        font-size: clamp(23px, 2.05vw, 35px);
+        font-weight: 680;
+        letter-spacing: -0.03em;
+        line-height: 1.35;
+      }
+      .group {
+        border: 1px solid var(--line);
+        background: #1b1a22;
+        padding: 4px;
+        border-radius: 12px;
+        gap: 3px;
+        flex: none;
+      }
+      .group button {
+        height: 32px;
+        padding: 0 15px;
+        border-radius: 8px;
+        color: #afadbf;
+        font-size: 13px;
+        font-weight: 550;
+      }
+      .group button[aria-pressed='true'] {
+        background: #413452;
+        color: #e5d4ff;
+        box-shadow: inset 0 0 0 1px #714fa3;
+      }
+      .group button:hover {
+        color: white;
+      }
+      .panel {
+        border-radius: 18px;
+        overflow: hidden;
+        border: 1px solid #ffffff14;
+        box-shadow: 0 20px 55px #08061345;
+        background: #1a1a21;
+      }
+      .stage {
+        position: relative;
+        background: radial-gradient(82% 160% at center, #39264c, #0c0b14);
+        height: min(
+          62vh,
+          calc((93vw - clamp(305px, 26vw, 393px) - clamp(22px, 2.5vw, 40px) - 2px) * 0.5625),
+          610px
+        );
+        min-height: 265px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .stage.portrait {
+        height: clamp(410px, 68vh, 830px);
+      }
+      video {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        display: block;
+        cursor: pointer;
+      }
+      #error {
+        position: absolute;
+        max-width: 85%;
+        padding: 12px 18px;
+        border-radius: 10px;
+        background: #17131ffc;
+        color: #ebccff;
+        font-size: 14px;
+      }
+      .transport {
+        padding: 13px 19px;
+        gap: 15px;
+        border-top: 1px solid #ffffff0b;
+      }
+      .transport button {
+        height: 34px;
+        width: 32px;
+        color: #d7d5e7;
+        flex: none;
+      }
+      .transport button:hover {
+        color: var(--violet);
+      }
+      #play {
+        background: var(--violet);
+        color: #241931;
+        border-radius: 50%;
+        width: 36px;
+        height: 36px;
+      }
+      #play:hover {
+        background: #e0c7ff;
+      }
+      #play svg {
+        fill: currentColor;
+        stroke-width: 1.5;
+        width: 17px;
+      }
+      time {
+        font:
+          500 12px/1.2 'Segoe UI',
+          sans-serif;
+        font-variant-numeric: tabular-nums;
+      }
+      #end {
+        color: var(--dim);
+      }
+      #seek {
+        appearance: none;
+        display: block;
+        height: 5px;
+        min-width: 35px;
+        flex: 1;
+        background: linear-gradient(to right, var(--violet) var(--pos, 0%), #454350 var(--pos, 0%));
+        border-radius: 4px;
+        cursor: pointer;
+      }
+      #seek::-webkit-slider-thumb {
+        appearance: none;
+        width: 12px;
+        height: 12px;
+        background: #e2d0ff;
+        border-radius: 50%;
+      }
+      section footer {
+        justify-content: space-between;
+        gap: 12px;
+        margin-top: 21px;
+        color: var(--dim);
+        font-size: 13px;
+        flex-wrap: wrap;
+      }
+      .brand-footer {
+        padding: 18px 0 24px;
+        border-top: 1px solid var(--line);
+        font-size: 13px;
+        line-height: 1.7;
+        text-align: center;
+        text-wrap: balance;
+        color: var(--dim);
+      }
+      #meta {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-variant-numeric: tabular-nums;
+      }
+      #meta:before {
+        display: inline-block;
+        background: var(--mint);
+        content: '';
+        height: 7px;
+        width: 7px;
+        border-radius: 100%;
+        box-shadow: 0 0 11px #7dfad099;
+      }
+      .files {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .files a {
+        padding: 10px 17px;
+        border: 1px solid #393843;
+        border-radius: 10px;
+        color: #e5e3f3;
+        font-weight: 600;
+      }
+      .files a:first-child {
+        background: var(--violet);
+        color: #21182e;
+        border: 1px solid transparent;
+      }
+      .files a:hover {
+        filter: brightness(1.13);
+        border-color: #ceafff;
+      }
+      .files svg {
+        width: 16px;
+        height: 16px;
+      }
+      aside h2 {
+        display: flex;
+        align-items: center;
+        gap: 11px;
+        font-size: 17px;
+        letter-spacing: -0.02em;
+        height: 42px;
+        margin-bottom: 22px;
+      }
+      aside svg {
+        color: var(--violet);
+      }
+      #library {
+        display: grid;
+        gap: 12px;
+      }
+      #library button {
+        padding: 12px;
+        text-align: left;
+        justify-content: flex-start;
+        gap: 14px;
+        border-radius: 14px;
+        background: #191920;
+        border: 1px solid #ffffff0d;
+        min-width: 0;
+        color: #f5f3ff;
+      }
+      #library button[aria-pressed='true'] {
+        border-color: #b98af4;
+        background: linear-gradient(110deg, #352a44, #282234);
+      }
+      #library button:hover {
+        background-color: #24232e;
+      }
+      #library img {
+        width: 34%;
+        aspect-ratio: 16/9;
+        object-fit: cover;
+        border-radius: 7px;
+        flex: none;
+      }
+      #library b {
+        font-size: 14px;
+        display: block;
+        font-weight: 600;
+        line-height: 1.45;
+      }
+      #library small {
+        display: flex;
+        align-items: center;
+        color: #a8a6bb;
+        margin-top: 7px;
+        font-size: 12px;
+        gap: 7px;
+      }
+      #library [aria-pressed='true'] small {
+        color: #d5b8ff;
+      }
+      .note {
+        margin-top: 21px;
+        display: flex;
+        gap: 11px;
+        color: #9e9bac;
+        font-size: 13px;
+        line-height: 1.8;
+      }
+      .note svg {
+        width: 16px;
+        height: 16px;
+        margin-top: 4px;
+      }
+      @media (max-width: 1060px) {
+        main {
+          grid-template-columns: minmax(0, 1fr) 283px;
+          gap: 20px;
+        }
+        #library button {
+          padding: 9px;
+          gap: 10px;
+        }
+        #library b {
+          font-size: 13px;
+        }
+        .stage {
+          height: auto;
+          aspect-ratio: 16/9;
+          min-height: 0;
+        }
+        .stage.portrait {
+          aspect-ratio: auto;
+        }
+        .headline {
+          min-height: 42px;
+        }
+        .group button {
+          padding: 0 9px;
+          font-size: 12px;
+        }
+        .transport {
+          gap: 10px;
+        }
+        .files a {
+          padding: 9px 12px;
+        }
+      }
+      @media (max-width: 850px) {
+        main {
+          grid-template-columns: 1fr;
+          gap: 24px;
+          padding-block: 22px;
+        }
+        nav {
+          height: 65px;
+        }
+        nav strong {
+          font-size: 19px;
+        }
+        nav img {
+          width: 39px;
+          height: 39px;
+        }
+        aside h2 {
+          margin-bottom: 10px;
+        }
+        #library {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        .stage.portrait {
+          height: clamp(380px, 62vh, 690px);
+        }
+        .headline {
+          margin-bottom: 16px;
+        }
+        section footer {
+          margin-top: 15px;
+        }
+      }
+      @media (max-width: 590px) {
+        nav {
+          gap: 8px;
+        }
+        .locale {
+          gap: 7px;
+        }
+        .tag,
+        .locale svg {
+          display: none;
+        }
+        .headline {
+          align-items: flex-start;
+          flex-direction: column;
+          gap: 13px;
+        }
+        .group {
+          width: 100%;
+        }
+        .group button {
+          flex: 1;
+        }
+        .panel {
+          border-radius: 13px;
+        }
+        #library {
+          grid-template-columns: 1fr;
+          gap: 9px;
+        }
+        .transport {
+          gap: 6px;
+          padding: 10px;
+        }
+        .transport button {
+          width: 29px;
+        }
+        #play {
+          width: 32px;
+          height: 32px;
+        }
+        #play svg {
+          width: 14px;
+        }
+        #library img {
+          width: 28%;
+        }
+        #library b {
+          font-size: 14px;
+        }
+        #meta {
+          font-size: 12px;
+        }
+        .files {
+          width: 100%;
+        }
+        .files a {
+          flex: 1;
+        }
+      }
+      @media (min-width: 851px) and (max-height: 825px) {
+        nav {
+          height: 62px;
+        }
+        main {
+          padding: 18px 0 12px;
+        }
+        .headline,
+        aside h2 {
+          margin-bottom: 12px;
+        }
+        .stage,
+        .stage.portrait {
+          max-height: max(280px, calc(100vh - 264px));
+        }
+        .transport {
+          padding-block: 9px;
+        }
+        section footer {
+          margin-top: 12px;
+        }
+      }
+      body:has(.expanded) {
+        overflow: hidden;
+      }
+      .panel.expanded {
+        position: fixed;
+        inset: 0;
+        z-index: 10;
+        width: 100%;
+        height: 100dvh;
+        display: flex;
+        flex-direction: column;
+        border: 0;
+        border-radius: 0;
+      }
+      .panel.expanded .stage {
+        flex: 1;
+        min-height: 0;
+        max-height: none;
+        height: auto;
+        aspect-ratio: auto;
+        background: #060509;
+      }
+      .panel.expanded .transport {
+        flex: none;
+      }
+      .panel.expanded #expand {
+        color: var(--violet);
+      }
+    </style>
+  </head>
+  <body>
+    <svg aria-hidden="true" style="position: absolute; width: 0; height: 0; overflow: hidden">
+      <defs>
+        <symbol id="globe" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9.5" />
+          <path d="M2.5 12h19M12 2.5q-9 9.5 0 19M12 2.5q9 9.5 0 19" />
+        </symbol>
+        <symbol id="land" viewBox="0 0 24 24">
+          <rect x="2" y="5" width="20" height="14" rx="2" />
+        </symbol>
+        <symbol id="port" viewBox="0 0 24 24">
+          <rect x="5" y="2" width="14" height="20" rx="2" />
+        </symbol>
+        <symbol id="get" viewBox="0 0 24 24">
+          <path d="M12 2v13m-5-5 5 5 5-5M3 15v5a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-5" />
+        </symbol>
+        <symbol id="full" viewBox="0 0 24 24">
+          <path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6" />
+        </symbol>
+        <symbol id="speaker" viewBox="0 0 24 24">
+          <path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8M19 5q7 7 0 14" />
+        </symbol>
+        <symbol id="quiet" viewBox="0 0 24 24">
+          <path d="M3 9h4l5-4v14l-5-4H3zM16 9l6 6m-6 0 6-6" />
+        </symbol>
+        <symbol id="begin" viewBox="0 0 24 24"><path d="M6 3l14 9-14 9Z" /></symbol>
+        <symbol id="pause" viewBox="0 0 24 24"><path d="M6 4h3v16H6zM15 4h3v16h-3z" /></symbol>
+        <symbol id="layers" viewBox="0 0 24 24">
+          <path d="m12 2 10 5-10 5L2 7ZM2 12l10 5 10-5M2 17l10 5 10-5" />
+        </symbol>
+        <symbol id="sound" viewBox="0 0 24 24">
+          <path d="M3 13v-2M8 18V6m5 15V3m5 13V8m4 5v-2" />
+        </symbol>
+      </defs>
+    </svg>
+    <header>
+      <nav>
+        <img src="public/brand/nox.png" alt="" />
+        <strong data-zh="夜喵动效" data-en="Nox Motion"></strong>
+        <span class="tag" data-zh="样片集" data-en="Showcase"></span>
+        <div class="locale">
+          <svg aria-hidden="true"><use href="#globe" /></svg>
+          <button id="zh" lang="zh-CN">中文</button><span>/</span
+          ><button id="en" lang="en" aria-label="English">EN</button>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section>
+        <div class="headline">
+          <h1 id="heading"></h1>
+          <div class="group">
+            <button id="wide">
+              <svg aria-hidden="true"><use href="#land" /></svg
+              ><span data-zh="横屏 16:9" data-en="Landscape 16:9"></span>
+            </button>
+            <button id="tall">
+              <svg aria-hidden="true"><use href="#port" /></svg
+              ><span data-zh="竖屏 9:16" data-en="Portrait 9:16"></span>
+            </button>
+          </div>
+        </div>
+        <div class="panel" id="panel">
+          <div class="stage" id="stage">
+            <video id="movie" playsinline preload="auto"></video>
+            <p
+              id="error"
+              role="alert"
+              hidden
+              data-zh="未能播放。请将样片页和 out 文件夹一起解压，或在本机播放器中打开 MP4。"
+              data-en="Extract the page and the out folder together, or open the MP4 in your media player."
+            ></p>
+          </div>
+          <div class="transport">
+            <button id="play">
+              <svg aria-hidden="true"><use href="#begin" /></svg>
+            </button>
+            <time id="now">00:00</time>
+            <input id="seek" value="0" type="range" min="0" step="0.01" />
+            <time id="end"></time>
+            <button id="volume">
+              <svg aria-hidden="true"><use href="#speaker" /></svg>
+            </button>
+            <button id="expand">
+              <svg aria-hidden="true"><use href="#full" /></svg>
+            </button>
+          </div>
+        </div>
+        <footer>
+          <span id="meta"></span>
+          <div class="files">
+            <a id="mp4" download
+              ><svg aria-hidden="true"><use href="#get" /></svg
+              ><span data-zh="保存 MP4" data-en="Save MP4"></span
+            ></a>
+            <a id="srt" download
+              ><svg aria-hidden="true"><use href="#get" /></svg
+              ><span data-zh="字幕 SRT" data-en="Save SRT"></span
+            ></a>
+          </div>
+        </footer>
+      </section>
+      <aside>
+        <h2>
+          <svg aria-hidden="true"><use href="#layers" /></svg
+          ><span data-zh="播放列表" data-en="Playlist"></span>
+        </h2>
+        <div id="library"></div>
+        <div class="note">
+          <svg aria-hidden="true"><use href="#sound" /></svg>
+          <p
+            data-zh="切换语言可观看《夜喵的动效手记》的中英文版。科技篇和商业篇保留普通话解说。"
+            data-en="Switch languages for both editions of Motion Notes. The AI and business explainers use Mandarin narration."
+          ></p>
+        </div>
+      </aside>
+    </main>
+    <footer
+      class="brand-footer"
+      data-zh="© 2026–2027 NOX 原创出品，归属 NOX 个人品牌系列作品，未经授权禁止冒用名义二次打包或商业分发。"
+      data-en="© 2026–2027 NOX. This original work is part of the NOX personal brand series. You may not repackage it under the NOX name or distribute it commercially without permission."
+    ></footer>
+    <script>
+      (() => {
+        'use strict';
+        const $ = (id) => document.getElementById(id);
+        const player = $('movie');
+        const t = (zh, en) => (english ? en : zh);
+        const time = (s) => '00:' + String(Math.floor(s)).padStart(2, '0');
+        let english = false,
+          vertical = false,
+          current = 0;
+        const library = () => [
+          [
+            t('夜喵的动效手记', 'Nox’s Motion Notes'),
+            30,
+            t('夜喵紫', 'Nox Violet'),
+            'nox.' + t('zh', 'en') + '-nox-violet',
+            'nox' + t('', '-en'),
+          ],
+          [
+            t('大模型推理，便宜了多少？', 'The cost of AI inference'),
+            38,
+            t('深空黑', 'Apple Dark'),
+            'episodes/inference-apple-dark',
+            'inference',
+          ],
+          [
+            t('AI 副业，接一单赚多少？', 'How much does a gig pay?'),
+            38,
+            t('暖调杂志', 'Editorial Warm'),
+            'episodes/side-job-editorial-warm',
+            'side-job',
+          ],
+          [
+            t('一份剧本，两种画幅', 'One script, two formats'),
+            30,
+            t('科技蓝', 'Cyber Clean'),
+            'episodes/starter-cyber-clean',
+            'starter',
+          ],
+        ];
+        function label(id, text) {
+          $(id).title = text;
+          $(id).setAttribute('aria-label', text);
+        }
+        function refreshPlayback() {
+          const playing = !player.paused && !player.ended;
+          $('play')
+            .querySelector('use')
+            .setAttribute('href', playing ? '#pause' : '#begin');
+          $('volume')
+            .querySelector('use')
+            .setAttribute('href', player.muted ? '#quiet' : '#speaker');
+          label('play', playing ? t('暂停', 'Pause') : t('播放', 'Play'));
+          label('volume', player.muted ? t('取消静音', 'Unmute') : t('静音', 'Mute'));
+        }
+        function tick() {
+          const pos = player.currentTime || 0;
+          $('now').textContent = time(pos);
+          $('seek').value = pos;
+          $('seek').style.setProperty('--pos', (100 * pos) / Number($('seek').max) + '%');
+        }
+        function load(index, keepTime = false) {
+          const resume = keepTime && !player.paused;
+          const pos = keepTime && !player.ended ? player.currentTime : 0;
+          current = index;
+          const items = library();
+          const [title, seconds, theme, base, thumbnail] = items[index];
+          const file = 'out/' + base + '-' + (vertical ? 'vertical' : 'horizontal');
+          document.documentElement.lang = t('zh-CN', 'en');
+          document.title = t('夜喵动效 · ', 'Nox Motion · ') + title;
+          document
+            .querySelectorAll('[data-zh]')
+            .forEach((el) => (el.textContent = el.dataset[t('zh', 'en')]));
+          $('heading').textContent = title;
+          $('meta').textContent =
+            theme + '  ·  ' + (vertical ? '1080 × 1920' : '1920 × 1080') + '  ·  60 fps';
+          $('stage').classList.toggle('portrait', vertical);
+          $('end').textContent = time(seconds);
+          $('seek').max = seconds;
+          label('seek', t('进度', 'Seek'));
+          label('expand', t('全屏', 'Fullscreen'));
+          label('movie', title);
+          for (const [key, on] of [
+            ['zh', !english],
+            ['en', english],
+            ['wide', !vertical],
+            ['tall', vertical],
+          ])
+            $(key).setAttribute('aria-pressed', String(on));
+          $('library').replaceChildren(
+            ...items.map(([name, len, palette, , poster], i) => {
+              const button = document.createElement('button');
+              button.setAttribute('aria-pressed', String(index === i));
+              const image = document.createElement('img');
+              image.src = 'docs/' + poster + '.jpg';
+              image.alt = '';
+              const text = document.createElement('span');
+              const head = document.createElement('b');
+              head.textContent = name;
+              const detail = document.createElement('small');
+              detail.textContent = palette + '  ·  ' + time(len);
+              text.append(head, detail);
+              button.append(image, text);
+              button.onclick = () => {
+                if (i !== current) load(i);
+              };
+              return button;
+            }),
+          );
+          for (const ext of ['mp4', 'srt']) $(ext).href = file + '.' + ext;
+          if (player.getAttribute('src') !== file + '.mp4') {
+            player.pause();
+            $('error').hidden = true;
+            if (vertical || pos > 0) player.removeAttribute('poster');
+            else player.poster = 'docs/' + thumbnail + '.jpg';
+            player.src = file + '.mp4';
+            if (pos > 0) player.currentTime = pos;
+            if (resume) player.play().catch(() => {});
+          }
+          tick();
+          refreshPlayback();
+        }
+        $('en').onclick = () => {
+          english = true;
+          load(current, true);
+        };
+        $('zh').onclick = () => {
+          english = false;
+          load(current, true);
+        };
+        $('wide').onclick = () => {
+          vertical = false;
+          load(current, true);
+        };
+        $('tall').onclick = () => {
+          vertical = true;
+          load(current, true);
+        };
+        $('seek').oninput = () => {
+          player.removeAttribute('poster');
+          player.currentTime = Number($('seek').value);
+          tick();
+        };
+        $('play').onclick = player.onclick = () => {
+          if (player.paused)
+            player.play().catch(() => {
+              $('error').hidden = false;
+            });
+          else player.pause();
+        };
+        $('volume').onclick = () => (player.muted = !player.muted);
+        const panel = $('panel');
+        function expanded(on) {
+          panel.classList.toggle('expanded', on);
+          label('expand', on ? t('退出全屏', 'Exit fullscreen') : t('全屏', 'Fullscreen'));
+        }
+        $('expand').onclick = async () => {
+          if (panel.classList.contains('expanded')) {
+            if (document.fullscreenElement === panel)
+              await document.exitFullscreen().catch(() => {});
+            expanded(false);
+            return;
+          }
+          expanded(true);
+          if (document.fullscreenEnabled && panel.requestFullscreen) {
+            try {
+              await panel.requestFullscreen();
+            } catch {
+              /* Keep the window-sized player. */
+            }
+          }
+        };
+        document.addEventListener('fullscreenchange', () => {
+          expanded(document.fullscreenElement === panel);
+        });
+        player.onplay = player.onpause = player.onvolumechange = player.onended = refreshPlayback;
+        player.onloadedmetadata = player.ontimeupdate = tick;
+        player.onerror = () => {
+          $('error').hidden = false;
+        };
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') {
+            if (document.fullscreenElement === panel) document.exitFullscreen().catch(() => {});
+            expanded(false);
+          }
+          if (e.code === 'Space' && !e.target.closest('button,input,a,video')) {
+            e.preventDefault();
+            $('play').click();
+          }
+        });
+        load(0);
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,149 @@
+{
+  "$schema": "./script.schema.json",
+  "title": "夜喵的动效手记",
+  "format": "horizontal",
+  "theme": "nox-violet",
+  "brand": "夜喵动效",
+  "logo": "nox",
+  "episode": "VOL. 01",
+  "subtitles": true,
+  "audio": {
+    "music": {
+      "src": "audio/prism.mp3",
+      "volume": 0.44,
+      "fadeIn": 0.45,
+      "fadeOut": 1.5,
+      "loop": true
+    },
+    "voiceover": null,
+    "sfx": 0.34
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "duration": 5,
+      "art": "nox",
+      "eyebrow": "动效入门",
+      "lines": [
+        "让画面",
+        "**跟上节奏**"
+      ],
+      "deck": "从一段声音，到一支动效短片",
+      "captions": [
+        {
+          "start": 2.65,
+          "end": 4.88,
+          "text": "戴上耳机\n跟夜喵一起找节拍"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "duration": 5.5,
+      "eyebrow": "节拍换算",
+      "title": "一拍有**多少帧**？",
+      "value": 30,
+      "suffix": " 帧",
+      "metric": "每分钟 120 拍 · 每秒 60 帧",
+      "bars": [
+        {
+          "label": "半拍",
+          "value": 15,
+          "display": "15 帧"
+        },
+        {
+          "label": "一拍",
+          "value": 30,
+          "display": "30 帧",
+          "highlight": true
+        },
+        {
+          "label": "两拍",
+          "value": 60,
+          "display": "60 帧"
+        }
+      ],
+      "note": "每拍帧数 = 帧率 × 60 ÷ 每分钟拍数",
+      "captions": [
+        "假设音乐每分钟有 120 拍\n一拍就是半秒",
+        "换成每秒 60 帧的画面\n正好是 30 帧"
+      ]
+    },
+    {
+      "type": "compare",
+      "duration": 5.5,
+      "eyebrow": "画面层次",
+      "title": "把重拍留给**重点**",
+      "left": {
+        "title": "一起出现",
+        "items": [
+          "标题和数字同时弹出",
+          "每一行字都在抢注意力"
+        ]
+      },
+      "right": {
+        "title": "分拍入场",
+        "items": [
+          "先让标题提出问题",
+          "再用数字给出答案"
+        ]
+      },
+      "captions": [
+        "所有元素一起动\n观众先看哪里？",
+        "把数字留在下一拍\n视线就有了方向"
+      ]
+    },
+    {
+      "type": "timeline",
+      "duration": 6,
+      "eyebrow": "三个步骤",
+      "title": "先听，再**做动效**",
+      "nodes": [
+        {
+          "label": "听鼓点",
+          "detail": "标出最清楚的重拍",
+          "icon": "target"
+        },
+        {
+          "label": "排画面",
+          "detail": "把关键词放在重拍上",
+          "icon": "image"
+        },
+        {
+          "label": "留停顿",
+          "detail": "给观众时间读完",
+          "icon": "test"
+        }
+      ],
+      "captions": [
+        "先标出音乐的重拍\n给画面定几个落点",
+        "排好动效后再回放\n试着把每句话读完"
+      ]
+    },
+    {
+      "type": "quote",
+      "duration": 4.5,
+      "eyebrow": "夜喵手记",
+      "lines": [
+        "动起来吸引目光",
+        "**停下来让人读懂**"
+      ],
+      "attribution": "夜喵 · 动效手记 01",
+      "captions": [
+        "动与静交替\n画面才有节奏"
+      ]
+    },
+    {
+      "type": "outro",
+      "duration": 3.5,
+      "lines": [
+        "和夜喵一起",
+        "**做更好的动效**"
+      ],
+      "cta": "关注夜喵动效",
+      "captions": [
+        "下一期\n我们聊聊镜头衔接"
+      ]
+    }
+  ]
+}

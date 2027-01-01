@@ -1,0 +1,11 @@
+node_modules/
+build/
+workbench-dist/
+out/
+.qa/
+.cache/
+.DS_Store
+Thumbs.db
+*.log
+*.tsbuildinfo
+.env*

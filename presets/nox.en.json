@@ -1,0 +1,149 @@
+{
+  "$schema": "../script.schema.json",
+  "title": "Nox’s Motion Notes",
+  "format": "horizontal",
+  "theme": "nox-violet",
+  "brand": "Nox Motion",
+  "logo": "nox",
+  "episode": "VOL. 01",
+  "subtitles": true,
+  "audio": {
+    "music": {
+      "src": "audio/prism.mp3",
+      "volume": 0.44,
+      "fadeIn": 0.45,
+      "fadeOut": 1.5,
+      "loop": true
+    },
+    "voiceover": null,
+    "sfx": 0.34
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "duration": 5,
+      "art": "nox",
+      "eyebrow": "MOTION BASICS",
+      "lines": [
+        "Motion",
+        "**in rhythm**"
+      ],
+      "deck": "From a sound to a moving story",
+      "captions": [
+        {
+          "start": 2.65,
+          "end": 4.88,
+          "text": "Headphones on.\nFind the beat with Nox."
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "duration": 5.5,
+      "eyebrow": "TIMING",
+      "title": "How many frames in **one beat**?",
+      "value": 30,
+      "suffix": " frames",
+      "metric": "120 BPM · 60 frames per second",
+      "bars": [
+        {
+          "label": "Half a beat",
+          "value": 15,
+          "display": "15 frames"
+        },
+        {
+          "label": "One beat",
+          "value": 30,
+          "display": "30 frames",
+          "highlight": true
+        },
+        {
+          "label": "Two beats",
+          "value": 60,
+          "display": "60 frames"
+        }
+      ],
+      "note": "Frames per beat = fps × 60 ÷ BPM",
+      "captions": [
+        "At 120 beats per minute,\neach beat lasts half a second.",
+        "At 60 frames per second,\nthat gives you 30 frames."
+      ]
+    },
+    {
+      "type": "compare",
+      "duration": 5.5,
+      "eyebrow": "HIERARCHY",
+      "title": "Save the beat for **the reveal**",
+      "left": {
+        "title": "All at once",
+        "items": [
+          "Title and stat pop in",
+          "Every line competes"
+        ]
+      },
+      "right": {
+        "title": "One beat apart",
+        "items": [
+          "Start with the question",
+          "Answer it with the number"
+        ]
+      },
+      "captions": [
+        "When everything moves,\nwhere do you look first?",
+        "Delay the number by a beat\nto guide the eye."
+      ]
+    },
+    {
+      "type": "timeline",
+      "duration": 6,
+      "eyebrow": "THREE STEPS",
+      "title": "Listen first. **Then animate.**",
+      "nodes": [
+        {
+          "label": "Listen",
+          "detail": "Mark the downbeats",
+          "icon": "target"
+        },
+        {
+          "label": "Arrange",
+          "detail": "Time the key words",
+          "icon": "image"
+        },
+        {
+          "label": "Pause",
+          "detail": "Leave time to read",
+          "icon": "test"
+        }
+      ],
+      "captions": [
+        "Mark the strongest beats\nand plan your key moments.",
+        "Play it back and check\nthat you can read every line."
+      ]
+    },
+    {
+      "type": "quote",
+      "duration": 4.5,
+      "eyebrow": "MOTION NOTES",
+      "lines": [
+        "Motion draws the eye.",
+        "**A pause lets it read.**"
+      ],
+      "attribution": "Nox · Motion Notes 01",
+      "captions": [
+        "Rhythm lives in motion\nand in the space between."
+      ]
+    },
+    {
+      "type": "outro",
+      "duration": 3.5,
+      "lines": [
+        "Make it move",
+        "**with Nox**"
+      ],
+      "cta": "Follow Nox Motion",
+      "captions": [
+        "Up next,\ncutting between scenes."
+      ]
+    }
+  ]
+}

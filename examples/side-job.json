@@ -1,0 +1,197 @@
+{
+  "$schema": "../script.schema.json",
+  "title": "AI 副业，接一单赚多少？",
+  "theme": "editorial-warm",
+  "format": "vertical",
+  "brand": "夜喵动效",
+  "logo": "nox",
+  "series": "生意笔记",
+  "episode": "VOL. 02",
+  "subtitles": true,
+  "audio": {
+    "music": {
+      "src": "audio/folio.mp3",
+      "volume": 0.21,
+      "fadeIn": 0.7,
+      "fadeOut": 1.6
+    },
+    "voiceover": {
+      "src": "audio/nox-side-job.wav",
+      "volume": 1
+    },
+    "sfx": 0.32
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "duration": 4.5,
+      "eyebrow": "THE SIDE JOB",
+      "lines": [
+        "AI 副业",
+        "**一单赚多少**？"
+      ],
+      "art": "coin",
+      "deck": "一张海报，拆开算笔账",
+      "captions": [
+        {
+          "start": 0.22,
+          "end": 4.25,
+          "text": "用人工智能做张海报\n收 300 块，划算吗？"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "duration": 7.5,
+      "eyebrow": "CASE STUDY",
+      "title": "先扣掉**两笔开支**",
+      "prefix": "¥",
+      "value": 210,
+      "metric": "这单扣除软件和素材后的余额",
+      "bars": [
+        {
+          "label": "订单收入",
+          "value": 300,
+          "display": "¥300",
+          "highlight": true
+        },
+        {
+          "label": "软件分摊",
+          "value": 30,
+          "display": "¥30"
+        },
+        {
+          "label": "素材采购",
+          "value": 60,
+          "display": "¥60"
+        }
+      ],
+      "note": "假设案例  ·  暂不计税费和其他开支",
+      "captions": [
+        {
+          "start": 0.1,
+          "end": 4.48,
+          "text": "假设这一单，软件费分摊 30\n素材花了 60"
+        },
+        {
+          "start": 4.57,
+          "end": 7.35,
+          "text": "扣完这两笔\n还剩 210 块"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "duration": 7,
+      "eyebrow": "THE HIDDEN HOURS",
+      "title": "别只算**出图时间**",
+      "left": {
+        "title": "只看出图",
+        "items": [
+          "从输入提示词开始",
+          "生成第一版就停表"
+        ]
+      },
+      "right": {
+        "title": "算上全程",
+        "items": [
+          "从确认需求开始",
+          "改到客户验收为止"
+        ]
+      },
+      "captions": [
+        {
+          "start": 0.22,
+          "end": 3.02,
+          "text": "你可能会说\n出图只要 10 分钟"
+        },
+        {
+          "start": 3.05,
+          "end": 6.79,
+          "text": "可跟客户聊需求、来回改稿\n也得算时间"
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "duration": 7.7,
+      "eyebrow": "TIME SHEET",
+      "title": "这张海报用了**三小时**",
+      "nodes": [
+        {
+          "label": "沟通需求",
+          "icon": "brief",
+          "detail": "1 小时",
+          "at": 0.2
+        },
+        {
+          "label": "生成初稿",
+          "icon": "image",
+          "detail": "10 分钟",
+          "at": 2.18
+        },
+        {
+          "label": "修改交付",
+          "icon": "send",
+          "detail": "1 小时 50 分钟",
+          "at": 3.92
+        }
+      ],
+      "captions": [
+        {
+          "start": 0.18,
+          "end": 3.78,
+          "text": "沟通用了 1 小时\n出图 10 分钟"
+        },
+        {
+          "start": 3.87,
+          "end": 7.55,
+          "text": "修改和交付\n再用 1 小时 50 分钟"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "duration": 6.5,
+      "eyebrow": "THE REAL RATE",
+      "lines": [
+        "算上全部工时",
+        "每小时**剩 70 元**"
+      ],
+      "attribution": "210 元 ÷ 3 小时 = 70 元 / 小时",
+      "captions": [
+        {
+          "start": 0.11,
+          "end": 3.08,
+          "text": "一共 3 小时\n拿到 210 块"
+        },
+        {
+          "start": 3.18,
+          "end": 6.39,
+          "text": "这么一算\n每小时就剩 70 块"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "duration": 4.8,
+      "lines": [
+        "下次报价",
+        "**别漏算时间**"
+      ],
+      "cta": "关注夜喵",
+      "captions": [
+        {
+          "start": 0.12,
+          "end": 2.45,
+          "text": "别忘了\n时间也有成本"
+        },
+        {
+          "start": 2.53,
+          "end": 4.58,
+          "text": "关注夜喵\n我们下期见"
+        }
+      ]
+    }
+  ]
+}

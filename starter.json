@@ -1,0 +1,68 @@
+{
+  "$schema": "./script.schema.json",
+  "title": "一份剧本，两种画幅",
+  "duration": 30,
+  "theme": "cyber-clean",
+  "format": "vertical",
+  "brand": "夜喵动效",
+  "logo": "nox",
+  "series": "动效手记",
+  "episode": "VOL. 03",
+  "audio": {
+    "music": { "src": "audio/prism.mp3", "volume": 0.45, "fadeIn": 0.65, "fadeOut": 1.6 },
+    "voiceover": null,
+    "sfx": 0.38
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "lines": ["一份剧本", "**两种画幅**"],
+      "eyebrow": "MOTION DESIGN",
+      "art": "orbit",
+      "deck": "从横屏到竖屏，如何让画面依然好读？",
+      "captions": ["同一段解说\n怎样同时装进两种屏幕？"]
+    },
+    {
+      "type": "stat",
+      "title": "先固定**时间**",
+      "value": 1800,
+      "suffix": "帧",
+      "metric": "30 秒短片，每秒 60 帧",
+      "bars": [
+        { "label": "每秒 30 帧", "value": 900, "display": "900 帧" },
+        { "label": "每秒 60 帧", "value": 1800, "display": "1,800 帧", "highlight": true }
+      ],
+      "note": "总帧数 = 时长 × 帧率",
+      "captions": ["同样是 30 秒\n每秒 30 帧，共 900 帧", "每秒 60 帧\n就有 1,800 帧"]
+    },
+    {
+      "type": "compare",
+      "title": "再改变**空间**",
+      "left": { "title": "直接缩小", "items": ["文字跟着变小", "上下留下大块空白"] },
+      "right": { "title": "重新排版", "items": ["左右两栏改成上下两行", "单独给字幕留位置"] },
+      "captions": ["横屏缩进手机里\n小字会变得难读", "把并排的内容上下放\n字就能大一些"]
+    },
+    {
+      "type": "timeline",
+      "title": "导出前，检查**三处**",
+      "nodes": [
+        { "label": "标题", "detail": "重点词有没有被拆开", "icon": "brief" },
+        { "label": "图表", "detail": "数字和单位是否清楚", "icon": "image" },
+        { "label": "字幕", "detail": "底部有没有留白", "icon": "target" }
+      ],
+      "captions": ["先读一遍标题\n再核对图表里的单位", "最后看字幕\n给播放器控件留出空间"]
+    },
+    {
+      "type": "quote",
+      "lines": ["屏幕换了方向", "**阅读顺序不变**"],
+      "attribution": "标题 → 证据 → 结论",
+      "captions": ["让观众顺着同一条线索\n从问题走到答案"]
+    },
+    {
+      "type": "outro",
+      "lines": ["横竖两版", "**一起导出**"],
+      "cta": "关注夜喵",
+      "captions": ["下一次发片\n试试用同一份剧本"]
+    }
+  ]
+}

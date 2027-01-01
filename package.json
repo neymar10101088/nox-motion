@@ -1,0 +1,60 @@
+{
+  "name": "nox-motion",
+  "version": "1.1.0",
+  "private": true,
+  "description": "夜喵动效 · Nox Motion 双语视频工作台",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "scripts": {
+    "dev": "tsx tools/workbench.ts",
+    "studio": "remotion studio src/index.ts --port=3210",
+    "build": "npm run build:ui && npm run build:film",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "check": "npm run typecheck && npm test && npm run validate",
+    "validate": "tsx tools/render.ts --check",
+    "render": "tsx tools/render.ts",
+    "render:vertical": "tsx tools/render.ts --format vertical",
+    "render:horizontal": "tsx tools/render.ts --format horizontal",
+    "render:both": "tsx tools/render.ts --format both",
+    "render:examples": "tsx tools/render.ts --dir examples --format both --out out/episodes",
+    "render:starter": "tsx tools/render.ts --script starter.json --format both --out out/episodes",
+    "still": "tsx tools/render.ts --still",
+    "grain": "node tools/grain.mjs",
+    "audio": "node tools/sound-design.mjs",
+    "schema": "tsx tools/schema.ts",
+    "build:film": "remotion bundle src/index.ts --out-dir=build",
+    "build:ui": "tsx tools/workbench.ts --build",
+    "render:nox": "tsx tools/render.ts --dir presets --format both"
+  },
+  "dependencies": {
+    "@remotion/captions": "4.0.553",
+    "@remotion/layout-utils": "4.0.553",
+    "@remotion/media": "4.0.553",
+    "@remotion/player": "4.0.553",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "remotion": "4.0.553",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter-tight": "6.0.2",
+    "@fontsource-variable/noto-sans-sc": "6.0.2",
+    "@fontsource-variable/noto-serif-sc": "6.0.2",
+    "@remotion/bundler": "4.0.553",
+    "@remotion/cli": "4.0.553",
+    "@remotion/renderer": "4.0.553",
+    "@remotion/tailwind-v4": "4.0.553",
+    "@tailwindcss/node": "4.2.0",
+    "@tailwindcss/oxide": "4.2.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "esbuild": "0.28.1",
+    "prettier": "^3.7.0",
+    "tailwindcss": "4.2.0",
+    "tsx": "^4.21.0",
+    "typescript": "~5.9.3"
+  }
+}

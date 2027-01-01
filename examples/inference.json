@@ -1,0 +1,188 @@
+{
+  "$schema": "../script.schema.json",
+  "title": "大模型推理，便宜了多少？",
+  "theme": "apple-dark",
+  "format": "horizontal",
+  "brand": "夜喵动效",
+  "logo": "nox",
+  "series": "科技观察",
+  "episode": "VOL. 01",
+  "subtitles": true,
+  "audio": {
+    "music": {
+      "src": "audio/prism.mp3",
+      "volume": 0.21,
+      "fadeIn": 0.65,
+      "fadeOut": 1.6
+    },
+    "voiceover": {
+      "src": "audio/nox-inference.wav",
+      "volume": 1
+    },
+    "sfx": 0.32
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "duration": 4.5,
+      "eyebrow": "INFERENCE COST",
+      "lines": [
+        "大模型推理",
+        "**便宜了多少**？"
+      ],
+      "art": "chip",
+      "deck": "斯坦福 AI Index 2025  ·  推理价格追踪",
+      "captions": [
+        {
+          "start": 0.28,
+          "end": 4.22,
+          "text": "大模型做一次推理\n到底便宜了多少？"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "duration": 7.5,
+      "eyebrow": "PRICE PER MILLION TOKENS",
+      "title": "同等成绩下，**价格骤降**",
+      "value": 99.65,
+      "decimals": 2,
+      "suffix": "%",
+      "metric": "每百万词元的价格降幅",
+      "bars": [
+        {
+          "label": "2022 年 11 月",
+          "value": 20,
+          "display": "$20.00"
+        },
+        {
+          "label": "2024 年 10 月",
+          "value": 0.07,
+          "display": "$0.07",
+          "highlight": true
+        }
+      ],
+      "note": "来源  ·  Stanford AI Index 2025，第 1 章",
+      "captions": [
+        {
+          "start": 0.1,
+          "end": 3.84,
+          "text": "按每百万个词元算\n从 20 美元"
+        },
+        {
+          "start": 3.86,
+          "end": 7.39,
+          "text": "降到 7 美分\n连原来的百分之一都不到"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "duration": 7,
+      "eyebrow": "THE BENCHMARK",
+      "title": "怎么比，才算**公平**？",
+      "left": {
+        "title": "只看标价",
+        "items": [
+          "挑最便宜的模型",
+          "忽略答题准确率"
+        ]
+      },
+      "right": {
+        "title": "先看成绩",
+        "items": [
+          "让模型答同一套题",
+          "达标后再比较价格"
+        ]
+      },
+      "captions": [
+        {
+          "start": 0.22,
+          "end": 3.46,
+          "text": "光看价格\n很容易忽略一个问题"
+        },
+        {
+          "start": 3.53,
+          "end": 6.77,
+          "text": "两次测试\n模型考得一样好吗？"
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "duration": 7.8,
+      "eyebrow": "METHODOLOGY",
+      "title": "比价格，先对齐**三个条件**",
+      "nodes": [
+        {
+          "label": "同一套题",
+          "icon": "test",
+          "detail": "MMLU 基准测试",
+          "at": 0.56
+        },
+        {
+          "label": "同一门槛",
+          "icon": "target",
+          "detail": "达到 64.8 分",
+          "at": 3.83
+        },
+        {
+          "label": "同一单位",
+          "icon": "price",
+          "detail": "美元 / 百万词元",
+          "at": 5.68
+        }
+      ],
+      "captions": [
+        {
+          "start": 0.1,
+          "end": 3.8,
+          "text": "斯坦福的研究者\n先选定同一套考题"
+        },
+        {
+          "start": 3.85,
+          "end": 7.6,
+          "text": "再划一条分数线\n统一单位来比价"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "duration": 6.8,
+      "eyebrow": "KEY TAKEAWAY",
+      "lines": [
+        "同样的分数",
+        "**花更少的钱**"
+      ],
+      "attribution": "MMLU 基准测试  ·  2022.11 — 2024.10",
+      "captions": [
+        {
+          "start": 0.15,
+          "end": 3.65,
+          "text": "所以，便宜的是\n考到这个分数的成本"
+        },
+        {
+          "start": 3.88,
+          "end": 6.62,
+          "text": "换个任务\n降幅就可能不同了"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "duration": 4.4,
+      "lines": [
+        "下一期",
+        "**算算自己的账**"
+      ],
+      "cta": "关注夜喵",
+      "captions": [
+        {
+          "start": 0.19,
+          "end": 4.06,
+          "text": "关注夜喵，下一期\n咱们算算自己的账"
+        }
+      ]
+    }
+  ]
+}
